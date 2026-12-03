@@ -71,7 +71,6 @@
     <td width="32%" align="center" valign="middle">
       <img src="https://miro.medium.com/v2/resize:fit:1100/format:webp/1*uqKapKinwX2-JHpSf8Xu6Q@2x.jpeg" width="150" alt="Personal profile artwork"/>
       <br/>
-      <sub>THE PERSON BEHIND THE PROJECTS</sub>
     </td>
   </tr>
 </table>
